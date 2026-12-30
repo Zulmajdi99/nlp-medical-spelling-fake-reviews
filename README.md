@@ -27,7 +27,7 @@ The project has two parts:
 
 ## Part 2: Fake review detection
 
-![Performance of all 8 model configurations](images/fake_review_results.png)
+![Fake Review Detector app classifying a review as computer-generated](images/fake_review_app.png)
 
 **Data:** 40,432 balanced product reviews labelled computer-generated (CG) or original (OR). EDA showed original reviews are noticeably longer on average (397 vs 306 characters).
 
@@ -41,6 +41,8 @@ The project has two parts:
 | Linear SVM (tuned) | 0.9550 | 0.9552 | 0.9908 |
 
 Tuning added about 2 points of accuracy to Logistic Regression. The two tuned models are practically tied, so the simpler, interpretable Logistic Regression was chosen. It's also exported to a standalone HTML page that classifies reviews offline in the browser.
+
+![Performance of all 8 model configurations](images/fake_review_results.png)
 
 ---
 
